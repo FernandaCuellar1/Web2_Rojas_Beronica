@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color:white;
+    display: flex;
+    justify-content: space-between;
+}
+
+#contenedorP1 {
+    margin: 40px;
+    width: 100vw;
+    height: 180vh;
+    background-color: white;
+    border: solid 5px rgb(193, 168, 207);
+    padding: 20px;
+}
+
+.fotoPerfil {
+    margin: 10px;   
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.perfilImg {
+    width: 200px;  
+    height: 200px;
+     border: solid 4px rgb(193, 168, 207);
+     
+}
+
+.TituloDescripcion {
+    width: 100%;
+    background-color: rgb(213, 191, 226);
+    padding: 10px;
+    text-align: center;
+}
+
+.Descripcion {
+    padding: 15px;
+    font-size: 16px;
+}
+p {
+    text-align: justify; 
+    font-size: 14px; 
+    line-height: 1.6; 
+    font-family: Arial, sans-serif;
+}
+
+.tituloContacto {
+    background-color: rgb(193, 168, 207);
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.contactos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-area: "iconosContacto datosContacto";
+gap: 10px;
+    margin-top: 20px;
+}
+.iconosContacto {
+    display: flex;
+    flex-direction: column; 
+    align-items:normal;   
+    gap: 15px;             
+    margin-top: 15px;
+}
+
+.perfilContacto {
+    width: 50px;  
+    height: 50px;
+    margin-right: 10px;
+}
+.datosContacto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 20px;
+}
+
+.datosContacto p {
+     margin-top: 8px;
+     align-items: normal;
+    gap: 8px;
+    margin: 22px;
+}
+
+.contenedorP2 {
+    margin: 40px;
+    width: 70vw;
+    height: 180vh;
+    background-color: white;
+    padding: 20px;
+     border: solid 5px rgb(193, 168, 207);
+    justify-items: center;
+    }
+
+.nombre {
+    text-align: center;
+    font-size: 30px; 
+    font-weight: bold;
+    margin-bottom: 20px;
+    width: 100%;
+    overflow: hidden; 
+    white-space: nowrap; 
+    text-overflow: ellipsis; 
+p{
+    text-align: center;
+} 
+    }
+   
+
+.tituloExperiencia {
+    background-color: rgb(193, 168, 207);
+    text-align: center;
+    padding: 10px;
+    margin-top: 135px;
+}
+
+.experiencia{
+    padding: 15px;
+    font-size: 16px;
+p {
+    text-align: justify; 
+    font-size: 14px; 
+    line-height: 1.6; 
+    font-family: Arial, sans-serif;
+}
+}
+
+.tituloFormacion {
+    background-color: rgb(193, 168, 207);
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.formacion{
+       padding: 15px;
+    font-size: 16px;
+p {
+    text-align: justify; 
+    font-size: 14px; 
+    line-height: 1.6; 
+    font-family: Arial, sans-serif;
+}
+}
+
+@media screen and (max-width: 480px) {
+    #contenedorP1 {
+        width: 100%;
+        height: auto;
+        padding: 10px;
+    }
+
+    .fotoPerfilNombre {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .perfilImg {
+        width: 120px;
+        height: 120px;
+    }
+
+    .nombre {
+        text-align: center;
+    }
+
+    .contactos {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        margin-top: 20px;
+    }
+
+    .iconosContacto {
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .perfilContacto {
+        width: 40px;
+        height: 40px;
+        margin-right: 5px;
+    }
+
+    .datosContacto {
+        margin-left: 0;
+        margin-top: 10px;
+        text-align: center;
+    }
+
+    .datosContacto p {
+        margin-top: 8px;
+    }
+
+    .TituloDescripcion {
+        text-align: center;
+    }
+}
